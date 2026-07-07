@@ -1,0 +1,2 @@
+# Fiat-500-Dataset-Preprocessing-and-Data-Analysis-with-Python
+This project demonstrates data preprocessing (EDA) on the Fiat 500 dataset using Python. It covers data cleaning, handling missing values with mean, median, and mode, statistical analysis, visualization using Matplotlib and Seaborn, feature preparation,  train-test splitting for machine learning. It is a beginner-friendly data science project.
